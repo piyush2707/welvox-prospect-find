@@ -32,6 +32,16 @@ Ask the user for anything missing:
 ### 4. Output
 Fill `templates/output.md` for each company. Sort by best fit first.
 
+### 5. Export
+After the report, also save the same data as `prospects.json` in the working folder, using this shape:
+
+{"companies": [{"company": "", "website": "", "what_they_do": "", "stage_size": "", "fit": "", "customers": "", "customer_source": "", "contact_name": "", "contact_role": "", "contact_source": "", "outreach_angle": "", "confidence": ""}]}
+
+Then run:
+
+python3 scripts/export_csv.py prospects.json prospects.csv
+
+Tell the user where the CSV was saved.
 ## Rules
 - Never invent companies, names, roles, emails or customers.
 - Every claim needs a source URL.
